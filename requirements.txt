@@ -1,0 +1,16 @@
+streamlit
+torch
+torchvision
+torchaudio
+transformers
+diffusers
+accelerate
+safetensors
+numpy
+pillow
+opencv-python-headless
+librosa
+soundfile
+matplotlib
+plotly
+scipy
